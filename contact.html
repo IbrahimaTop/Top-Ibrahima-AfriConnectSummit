@@ -27,23 +27,215 @@
     <main>
         <header>
          <!-- Bannière + Fil d'Ariane-->
+          <nav>
+             <a href="index.html">Accueil</a>
+            <span>Contact</span>
+          </nav>
+          <h1>Réservez votre place</h1>
+          <p>
+            "Trois jours à ne pas manquer. Réservez votre place en quelques clics."
+          </p>
         </header>
 
         <section>
          <!-- Formulaire d'inscription -->
+         <form action="">
+            <div>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom">
+                <span></span>
+            </div>
+
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+                <span></span>
+            </div>
+
+            <div>
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone">
+                <span></span>
+            </div>
+
+            <div>
+                <label for="participation">type de participation</label>
+                <select name="participation" id="participation">
+                    <option value="">Choisir</option>
+                    <option value="participant">Participant</option>
+                    <option value="intervenant">Intervenant</option>
+                    <option value="partenaire">Sponsor / Partenaire</option>
+                    <option value="presse">Presse / Média</option>
+                    <option value="exposant">Exposant</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="pays">Pays</label>
+                <select name="pays" id="pays">
+                <option value="">Choisir un pays</option>
+                <option value="senegal">Sénégal</option>
+                <option value="ghana">Ghana</option>
+                <option value="maroc">Maroc</option>
+                <option value="gambie">Gambie</option>
+                <option value="sierra">Sierra Léone</option>
+                <option value="guinnee">Guinée Bissau</option>
+                <option value="mali">Mali</option>
+                <option value="afrique">Afrique du sud</option>
+                <option value="mauritanie">Mauritanie</option>
+                <option value="tunisie">Tunisie</option>
+                </select>
+            </div>
+            
+            <div>
+                <label for="motivation">Motivation</label>
+                <textarea name="motivation" id="motivation"></textarea>
+                <span></span>
+            </div>
+
+            <button type="submit">Envoyer mon inscription</button>
+         </form>
+
+         <div>
+            <h2>Nos coordonnées</h2>
+            <div>
+                <p>Centre universitaire Cheikh Anta Diop</p>
+                <p>Rond point Almadie, Dakar, Sénégal</p>
+            </div>
+            <div>
+                <p>+221 77 544 44 22</p>
+            </div>
+            <div>
+                <p>contact@africonnectsummit.sn</p>
+            </div>
+         </div>
         </section>
 
         <section>
          <!-- FAQ accordéon -->
+          <div>
+            <input type="checkbox" id="faq1">
+            <label for="faq1">
+                Comment puis-je m'inscrire à l'AfriConnect Summit 2026 ?
+            </label>
+            <div>
+                <p>
+                  Pour vous inscrire, cliquez sur le bouton « S'inscrire » présent sur la page d'accueil,
+                  remplissez le formulaire avec vos informations personnelles, puis validez votre inscription.
+                  Vous recevrez ensuite un e-mail de confirmation.
+                </p>
+            </div>
+          </div>
+
+          <div>
+            <input type="checkbox" id="faq2">
+            <label for="faq2">
+                L'événement est-il gratuit ?
+            </label>
+            <div>
+                <p>
+                  Oui, l'accès aux conférences principales est gratuit. Certaines activités
+                  ou ateliers spécialisés peuvent toutefois nécessiter une inscription payante.
+                </p>
+            </div>
+          </div>
+
+          <div>
+            <input type="checkbox" id="faq3">
+            <label for="faq3">
+                Où se déroule l'événement ?
+            </label>
+            <div>
+                <p>
+                  L'africonnectsummit 2026 se déroule
+                  au centre universitaire Cheikh Anta
+                  Diop de Dakar, avec des espaces dédiés aux 
+                  conférences, aux expositions et aux rencontres
+                  professionnelles.
+                </p>
+            </div>
+          </div>
+
+          <div>
+            <input type="checkbox" id="faq4">
+            <label for="faq4">
+                Comment puis-je devenir intervenant ?
+            </label>
+            <div>
+                <p>
+                  Vous pouvez soumettre votre candidature en remplissant
+                   le formulaire dédié sur la page
+                  « Contact » ou en envoyant votre proposition
+                   de conférence à l'équipe organisatrice.
+                </p>
+            </div>
+          </div>
+
+          <div>
+            <input type="checkbox" id="faq5">
+            <label for="faq5">
+                Comment contacter les organisateurs ?
+            </label>
+            <div>
+                <p>
+                    Vous pouvez nous contacter via le formulaire
+                    de la page « Contact » ou en utilisant 
+                    l'adresse e-mail et le numéro de téléphone
+                    indiqués sur le site.
+                </p>
+            </div>
+          </div>
         </section>
 
         <section>
         <!-- Carte Google Maps -->
+         <h2>Nous trouver</h2>
+         <iframe src="https://maps.app.goo.gl/rwEPdDT48n6gL7SF6" width="600" height="450" allowfullscreen="" loading="lazy"></iframe>
         </section>
     </main>
 
     <footer>
       <!-- Section footer -->
+        <div>
+        <div>
+            <a href="index.html">AfriConnect</a>
+            <p>
+                "Le sommet panafricain qui connecte
+                innovation, capitaux et talents du
+                continent."
+            </p>
+            <div>
+                <a href="">LinkedIn</a>
+                <a href="">Twitter</a>
+                <a href="">Instagram</a>
+            </div>
+        </div>
+
+        <div>
+            <h4>Navigation</h4>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="intervenants.html">Intervenants</a></li>
+                <li><a href="programme.html">Programme</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Informations</h4>
+            <ul>
+                <li><a href="">Lieu</a></li>
+                <li><a href="">Dates</a></li>
+                <li><a href="">Billetterie</a></li>
+                <li><a href="">Presse</a></li>
+            </ul>
+        </div>
+      </div>
+
+      <div>
+        <span>&copy; <span id="annee"></span> AfriConnect Summit.</span>
+        <span>Sénégal, Dakar</span>
+      </div>
     </footer>
 </body>
 </html>
