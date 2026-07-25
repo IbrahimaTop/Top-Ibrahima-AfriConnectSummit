@@ -1,229 +1,299 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accueil</title>
+    <!-- Votre feuille de style personnelle -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+          rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 <body>
-    <nav>
-     <div>
-        <a href="index.html">AfriConnect Summit 2026</a>
-        <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="intervenants.html">Intervenants</a></li>
-            <li><a href="programme.html">Programme</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-            <button aria-label="Activer le mode sombre"></button>
-            <button aria-label="Ouvrir le menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-      </div>
+    <nav class="custom-navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">AfriConnect Summit 2026</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-active">Accueil</a></li>
+                <li><a href="programme.html">Programme</a></li>
+                <li><a href="intervenants.html">Intervenants</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button aria-label="Activer le mode sombre" class="theme-toggle"><i class="bi bi-sun-fill"></i></button>
+                <button aria-label="Ouvrir le menu" class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
     </nav>
-    <main>
-        <header>
-         <!-- Section hero -->
-           <span>Sénégal . Dakar . 12-14 Avril 2026</span>
-           <h1>Le futur de l'Afrique se construit ici</h1>
-           <p>Trois jours pour se connecter fondateurs, Investisseurs et décideurs.</p>
-           <div>
-            <a href="contact.html">Réservez votre place</a>
-            <a href="programme.html">Découvrir le programme</a>
-           </div>
-
-           <div>
-            <div>
-                <span id="jours">00</span>
-                <span>Jours</span>
+    <!-- Section hero -->
+    <main class="main-content">
+        <header class="hero" id="hero">
+            <span class="hero-badge">Sénégal . Dakar . 12-14 Avril 2026</span>
+            <h1 class="hero-title">Le futur de l'Afrique se construit ici</h1>
+            <p class="hero-text">Trois jours pour se connecter fondateurs, Investisseurs et décideurs.</p>
+            <div class="hero-actions">
+                <a href="contact.html" class="btn btn-secondary">Réservez votre place</a>
+                <a href="programme.html" class="btn btn-secondary">Découvrir le programme</a>
             </div>
 
-            <div>
-                <span id="heures">00</span>
-                <span>Heures</span>
-            </div>
+            <div class="countdown" id="countdown">
+                <div class="countdown-card">
+                    <span id="jours" class="countdown-num">00</span>
+                    <span class="countdown-lab">Jours</span>
+                </div>
 
-            <div>
-                <span id="minutes">00</span>
-                <span>Minutes</span>
-            </div>
+                <div class="countdown-card">
+                    <span id="heures" class="countdown-num">00</span>
+                    <span class="countdown-lab">Heures</span>
+                </div>
 
-            <div>
-                <span id="secondes">00</span>
-                <span>Secondes</span>
+                <div class="countdown-card">
+                    <span id="minutes" class="countdown-num">00</span>
+                    <span class="countdown-lab">Minutes</span>
+                </div>
+
+                <div class="countdown-card">
+                    <span id="secondes" class="countdown-num">00</span>
+                    <span class="countdown-lab">Secondes</span>
+                </div>
             </div>
-           </div>
         </header>
 
-        <section>
-        <!-- Chiffres clés -->
-         <h2>Chiffres clés</h2>
-         <div>
-            <div>
-                <span class="stat-num">0</span>
-                <span>participants</span>
-            </div>
+        <section class="stats-section" id="stats">
+            <!-- Chiffres clés -->
+            <h2 class="section-title">Chiffres clés</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-num">0</span>
+                    <span class="stat-label">participants</span>
+                    <i class="bi bi-people"></i>
+                </div>
 
-            <div>
-                <span class="stat-num">0</span>
-                <span>Intervenants</span>
-            </div>
+                <div class="stat-card">
+                    <span class="stat-num">0</span>
+                    <span class="stat-label">Intervenants</span>
+                    <i class="bi bi-mic"></i>
+                </div>
 
-            <div>
-                <span class="stat-num">0</span>
-                <span>Jours</span>
-            </div>
+                <div class="stat-card">
+                    <span class="stat-num">0</span>
+                    <span class="stat-label">Jours</span>
+                    <i class="bi bi-calendar3"></i>
+                </div>
 
-            <div>
-                <span class="stat-num">0</span>
-                <span>Pays</span>
+                <div class="stat-card">
+                    <span class="stat-num">0</span>
+                    <span class="stat-label">Pays</span>
+                    <i class="bi bi-globe-central-south-asia"></i>
+                </div>
             </div>
-         </div>
         </section>
-        
-        <section>
-         <!-- Pourquoi participer -->
-          <h2>Pourquoi participer ?</h2>
-          <div>
-            <article>
-                <h3>Un réseau panafricain</h3>
-                <p>Au déla des conférences AfriConnect Summit
-                    une occasion de tisser les liens durables 
-                    à commencer par un réseau panafricain.
-                </p>
-            </article>
 
-            <article>
-                <h3>Des intervenants de premier plan</h3>
-                <p>"Le sommet réunit des voix qui comptent
-                     vraiment dans l'écosystème africain
-                     48 intervenants triés sur le volet,
-                      prêts à partager leur expertise."
-                 </p>
-            </article>
-
-            <article>
-                <h3>Des opportunités concrètes</h3>
-                <p>"Des ateliers de financement et
-                    des rendez-vous B2B pensés pour
-                    faire avancer concrètement vos
-                    projets."
+        <section class="features-section" id="features">
+            <!-- Pourquoi participer -->
+            <h2 class="section-title">Pourquoi participer ?</h2>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <i class="bi bi-diagram-3"></i>
+                    <h3>Un réseau panafricain</h3>
+                    <p>Au déla des conférences AfriConnect Summit
+                        une occasion de tisser les liens durables
+                        à commencer par un réseau panafricain.
                     </p>
-            </article>
-          </div>
+                </article>
+
+                <article class="feature-card">
+                    <i class="bi bi-mic"></i>
+                    <h3>Des intervenants de premier plan</h3>
+                    <p>"Le sommet réunit des voix qui comptent
+                        vraiment dans l'écosystème africain
+                        48 intervenants triés sur le volet,
+                        prêts à partager leur expertise."
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <i class="bi bi-briefcase"></i>
+                    <h3>Des opportunités concrètes</h3>
+                    <p>"Des ateliers de financement et
+                        des rendez-vous B2B pensés pour
+                        faire avancer concrètement vos
+                        projets."
+                    </p>
+                </article>
+            </div>
         </section>
 
-        <section>
-         <!-- Intervenants vedettes -->
-          <h2>Intervenants vedettes</h2>
-          <div>
-            <article>
-                <img src="https://images.unsplash.com/photo-1678282956162-f4d7e699f135?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Assane Traoré">
-                <h3>Assane Traoré</h3>
-                <p>PDG, EcoGrid Africa</p>
-                <span>Guinée Bissau</span>
-            </article>
+        <!-- Intervenants vedettes -->
+        <section class="speakers-section" id="speakers">
+            <h2 class="section-title">Intervenants vedettes</h2>
+            <div class="speakers-grid">
+                <article class="speaker-card">
+                    <img src="https://images.unsplash.com/photo-1678282956162-f4d7e699f135?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Assane Traoré" class="speaker-image">
+                    <div class="speaker-content">
+                        <h3 class="speaker-name">Assane Traoré</h3>
+                        <p class="speaker-role">PDG, EcoGrid Africa</p>
+                        <span class="speaker-country">Mali</span>
+                        </div>
+                       <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
 
-             <article>
-                <img src="images/muslim.jpg" alt="Aminata Ka">
-                <h3>Aminata Ka</h3>
-                <p>Fondatrice, Paynova</p>
-                <span>Guinée Bissau</span>
-            </article>
+                <article class="speaker-card">
+                    <img src="images/muslim.jpg" alt="Aminata Ka" class="speaker-image">
+                    <div class="speaker-content">
+                        <h3 class="speaker-name">Aminata Ka</h3>
+                        <p class="speaker-role">Fondatrice, Paynova</p>
+                        <span class="speaker-country">Sénégal</span>
+                    </div>
+                       <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
 
-             <article>
-                <img src="https://images.unsplash.com/photo-1678282955795-200c1e18bc7d?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Youssou Koné">
-                <h3>Youssou Koné</h3>
-                <p>Partner, Sahel Ventures</p>
-                <span>Guinée Bissau</span>
-            </article>
+                <article class="speaker-card">
+                    <img src="https://images.unsplash.com/photo-1678282955795-200c1e18bc7d?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Youssou Koné" class="speaker-image">
+                    <div class="speaker-content">
+                        <h3 class="speaker-name">Youssou Koné</h3>
+                        <p class="speaker-role">Partner, Sahel</p>
+                        <span class="speaker-country">Burkina Faso</span>
+                    </div>
+                       <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
 
-             <article>
-                <img src="https://images.unsplash.com/photo-1678282955808-de92256dbd59?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="David Magasi">
-                <h3>David Magasi</h3>
-                <p>CEO, AgriChain Kenya</p>
-                <span>Kenya</span>
-            </article>
-          </div>
-          <a href="intervenants.html">Voir tous les intervenants</a>
+                <article class="speaker-card">
+                    <img src="https://images.unsplash.com/photo-1678282955808-de92256dbd59?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="David Magasi" class="speaker-image">
+                    <div class="speaker-content">
+                        <h3 class="speaker-name">David Magasi</h3>
+                        <p class="speaker-role">CEO, AgriChain</p>
+                        <span class="speaker-country">Kenya</span>
+                    </div>
+                      <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+            </div>
+            <div class="section-action">
+                <a href="intervenants.html" class="btn btn-primary">Voir tous les intervenant</a>
+            </div>
         </section>
 
-        <section>
-            <!-- Sponsors -->
-             <h2>Nos partenaires</h2>
-             <div>
-                <span>Or</span>
-                <div>
-                    <div>Baobab Capital</div>
-                    <div>Zénith Télécom</div>
+        <!-- Sponsors -->
+        <section class="partners-section" id="partners">
+            <h2 class="section-title">Nos partenaires</h2>
+            <div class="partner-tier partner-gold">
+                <span class="tier-label">Or</span>
+                <div class="partner-grid">
+                    <div class="partner-card">Baobab Capital</div>
+                    <div class="partner-card">Zénith Télécom</div>
                 </div>
-             </div>
+            </div>
 
-             <div>
-                <span>Argent</span>
-                <div>
-                    <div>Nova Bank</div>
-                    <div>Galsen Cloud</div>
-                    <div>Umoja Logistics</div>
+            <div class="partner-tier partner-silver">
+                <span class="tier-label">Argent</span>
+                <div class="partner-grid">
+                    <div class="partner-card">Nova Bank</div>
+                    <div class="partner-card">Galsen Cloud</div>
+                    <div class="partner-card">Umoja Logistics</div>
                 </div>
-             </div>
+            </div>
 
-             <div>
-                <span>Bronze</span>
-                <div>
-                    <div>SavaneTech</div>
-                    <div>Litoral Media</div>
-                    <div>Harmattan Air</div>
-                    <div>Delta Print</div>
+            <div class="partner-tier partner-br">
+                <span class="tier-label">Bronze</span>
+                <div class="partner-grid">
+                    <div class="partner-card">SavaneTech</div>
+                    <div class="partner-card">Litoral Media</div>
+                    <div class="partner-card">Harmattan Air</div>
+                    <div class="partner-card">Delta Print</div>
                 </div>
-             </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-     <!-- Section footer -->
-      <div>
-        <div>
-            <a href="index.html">AfriConnect</a>
-               <p>"Le sommet panafricain qui connecte
-                innovation, capitaux et talents du
-                continent."
-             </p>
-            <div>
-                <a href="">LinkedIn</a>
-                <a href="">Twitter</a>
-                <a href="">Instagram</a>
+    <!-- Section footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">AfriConnect</a>
+                <p class="footer-text">"Le sommet panafricain qui connecte
+                    innovation, capitaux et talents du
+                    continent."
+                </p>
+                <div class="socials-links">
+                    <a href="" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="intervenants.html">Intervenants</a></li>
+                    <li><a href="programme.html">Programme</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <ul class="footer-links">
+                    <li><a href="">Lieu</a></li>
+                    <li><a href="">Dates</a></li>
+                    <li><a href="">Billetterie</a></li>
+                    <li><a href="">Presse</a></li>
+                </ul>
             </div>
         </div>
 
-        <div>
-            <h4>Navigation</h4>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="intervenants.html">Intervenants</a></li>
-                <li><a href="programme.html">Programme</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+        <div class="footer-bottom">
+            <span>&copy; <span id="annee"></span> AfriConnect Summit.</span>
+            <span>Sénégal, Dakar</span>
         </div>
-
-        <div>
-            <h4>Informations</h4>
-            <ul>
-                <li><a href="">Lieu</a></li>
-                <li><a href="">Dates</a></li>
-                <li><a href="">Billetterie</a></li>
-                <li><a href="">Presse</a></li>
-            </ul>
-        </div>
-      </div>
-
-      <div>
-        <span>&copy; <span id="annee"></span> AfriConnect Summit.</span>
-        <span>Sénégal, Dakar</span>
-      </div>
     </footer>
 
+    <!-- Votre script JavaScript -->
+    <script src="js/main.js"></script>
+
 </body>
+
 </html>

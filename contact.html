@@ -1,241 +1,332 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
+   <!-- Votre feuille de style personnelle -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+          rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
+
 <body>
-    <nav>
-     <div>
-        <a href="index.html">AfriConnect Summit 2026</a>
-        <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="intervenants.html">Intervenants</a></li>
-            <li><a href="programme.html">Programme</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-            <button aria-label="Activer le mode sombre"></button>
-            <button aria-label="Ouvrir le menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-      </div>
+    <nav class="custom-navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">AfriConnect Summit 2026</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="programme.html">Programme</a></li>
+                <li><a href="intervenants.html">Intervenants</a></li>
+                <li><a href="contact.html" class="nav-active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button aria-label="Activer le mode sombre" class="theme-toggle"><i class="bi bi-sun-fill"></i></button>
+                <button aria-label="Ouvrir le menu" class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
     </nav>
 
-    <main>
-        <header>
-         <!-- Bannière + Fil d'Ariane-->
-          <nav>
-             <a href="index.html">Accueil</a>
-            <span>Contact</span>
-          </nav>
-          <h1>Réservez votre place</h1>
-          <p>
-            "Trois jours à ne pas manquer. Réservez votre place en quelques clics."
-          </p>
+    <main class="main-content">
+        <header class="page-hero" id="contact-hero">
+            <!-- Bannière + Fil d'Ariane-->
+            <nav class="breadcrumb" aria-label="Fil d'Ariane">
+                <a href="index.html">Accueil</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="breadcrumb-current">Contact</span>
+            </nav>
+            <h1 class="page-title">Réservez votre place</h1>
+            <p class="page-soustitle">
+                "Trois jours à ne pas manquer. Réservez votre place en quelques clics."
+            </p>
         </header>
 
-        <section>
-         <!-- Formulaire d'inscription -->
-         <form action="">
-            <div>
-                <label for="nom">Nom</label>
-                <input type="text" id="nom" name="nom">
-                <span></span>
-            </div>
+        <!--CONTACT-->
+        <section class="contact-section" id="contact">
+            <div class="contact-grid">
+                <!--FORMULAIRE-->
+                <div class="contact-form-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Inscription au sommet</h2>
+                        <p>Remplissez votre formulaire pour confirmer votre participation.</p>
+                    </div>
 
-            <div>
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email">
-                <span></span>
-            </div>
+                    <form class="contact-form" id="registration-form" action="" method="post">
+                        <!--NOM-->
+                        <div class="form-group">
+                            <label for="nom" class="form-label">Nom</label>
+                            <input type="text" id="nom" name="nom" class="form-input" placeholder="Votre nom et prénom"
+                                required>
+                            <span class="form-error" id="nom-error"></span>
+                        </div>
 
-            <div>
-                <label for="telephone">Téléphone</label>
-                <input type="tel" id="telephone" name="telephone">
-                <span></span>
-            </div>
+                        <!--EMAIL-->
+                        <div class="form-group">
+                            <label for="email" class="form-label">Adresse e-mail</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                placeholder="vous@exemple.com" required>
+                            <span class="form-error" id="email-error"></span>
+                        </div>
 
-            <div>
-                <label for="participation">type de participation</label>
-                <select name="participation" id="participation">
-                    <option value="">Choisir</option>
-                    <option value="participant">Participant</option>
-                    <option value="intervenant">Intervenant</option>
-                    <option value="partenaire">Sponsor / Partenaire</option>
-                    <option value="presse">Presse / Média</option>
-                    <option value="exposant">Exposant</option>
-                </select>
-            </div>
+                        <!--TELEPHONE-->
+                        <div class="form-group">
+                            <label for="telephone" class="form-label">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" class="form-input"
+                                placeholder="+221 XX XXX XX XX" required>
+                            <span class="form-error" id="telephone-error"></span>
+                        </div>
 
-            <div>
-                <label for="pays">Pays</label>
-                <select name="pays" id="pays">
-                <option value="">Choisir un pays</option>
-                <option value="senegal">Sénégal</option>
-                <option value="ghana">Ghana</option>
-                <option value="maroc">Maroc</option>
-                <option value="gambie">Gambie</option>
-                <option value="sierra">Sierra Léone</option>
-                <option value="guinnee">Guinée Bissau</option>
-                <option value="mali">Mali</option>
-                <option value="afrique">Afrique du sud</option>
-                <option value="mauritanie">Mauritanie</option>
-                <option value="tunisie">Tunisie</option>
-                </select>
-            </div>
-            
-            <div>
-                <label for="motivation">Motivation</label>
-                <textarea name="motivation" id="motivation"></textarea>
-                <span></span>
-            </div>
+                        <!--PARTICIPATION-->
+                        <div class="form-group">
+                            <label for="participation" class="form-label">type de participation</label>
+                            <select name="participation" id="participation" class="form-select" required>
+                                <option value="">Choisir une option</option>
+                                <option value="participant">Participant</option>
+                                <option value="intervenant">Intervenant</option>
+                                <option value="partenaire">Sponsor / Partenaire</option>
+                                <option value="presse">Presse / Média</option>
+                                <option value="exposant">Exposant</option>
+                            </select>
+                        </div>
 
-            <button type="submit">Envoyer mon inscription</button>
-         </form>
+                        <!--PAYS-->
+                        <div class="form-group">
+                            <label for="pays" class="form-label">Pays</label>
+                            <select name="pays" id="pays" class="form-select" required>
+                                <option value="">Choisir un pays</option>
+                                <option value="senegal">Sénégal</option>
+                                <option value="ghana">Ghana</option>
+                                <option value="maroc">Maroc</option>
+                                <option value="gambie">Gambie</option>
+                                <option value="sierra">Sierra Léone</option>
+                                <option value="guinnee">Guinée Bissau</option>
+                                <option value="mali">Mali</option>
+                                <option value="afrique">Afrique du sud</option>
+                                <option value="mauritanie">Mauritanie</option>
+                                <option value="tunisie">Tunisie</option>
+                            </select>
+                        </div>
 
-         <div>
-            <h2>Nos coordonnées</h2>
-            <div>
-                <p>Centre universitaire Cheikh Anta Diop</p>
-                <p>Rond point Almadie, Dakar, Sénégal</p>
+                        <!--MOTIVATION-->
+                        <div class="form-group">
+                            <label for="motivation" class="form-label">Motivation</label>
+                            <textarea name="motivation" id="motivation" class="form-textarea" rows="5" placeholder=""></textarea>
+                            <span class="form-error" id="motivation-error"></span>
+                        </div>
+
+                        <!--BUTTON-->
+                        <button type="submit" class="btn btn-primary btn-block">Envoyer mon inscription</button>
+                    </form>
+                </div>
+                <!--INFORMATIONS-->
+                <aside class="contact-info-card" id="contact-info">
+                    <h2 class="card-title">Nos coordonnées</h2>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon"></div>
+                            <div class="info-content">
+                                <h3><i class="bi bi-house"></i>Adresse</h3>
+                                <p>Centre universitaire Cheikh Anta Diop</p>
+                                <p>Rond point Almadie, Dakar, Sénégal</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"></div>
+                            <div class="info-content">
+                                <h3><i class="bi bi-telephone"></i>Téléphone</h3>
+                                <p>+221 77 544 44 22</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"></div>
+                            <div class="info-content">
+                                <h3><i class="bi bi-envelope"></i>E-mail</h3>
+                                <p>contact@africonnectsummit.sn</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-note">
+                        <p>
+                            Notre équipe répond généralement sous 24 heures pour les demandes
+                            d'inscription, de partenariat ou d'intervention.
+                        </p>
+                    </div>
+                </aside>
             </div>
-            <div>
-                <p>+221 77 544 44 22</p>
-            </div>
-            <div>
-                <p>contact@africonnectsummit.sn</p>
-            </div>
-         </div>
         </section>
 
-        <section>
-         <!-- FAQ accordéon -->
-          <div>
-            <input type="checkbox" id="faq1">
-            <label for="faq1">
-                Comment puis-je m'inscrire à l'AfriConnect Summit 2026 ?
-            </label>
-            <div>
-                <p>
-                  Pour vous inscrire, cliquez sur le bouton « S'inscrire » présent sur la page d'accueil,
-                  remplissez le formulaire avec vos informations personnelles, puis validez votre inscription.
-                  Vous recevrez ensuite un e-mail de confirmation.
-                </p>
+        <!-- FAQ accordéon -->
+        <section class="faq-section" id="faq">
+            <div class="section-header">
+                <h2 class="section-title">Questions fréquentes</h2>
+                <p>Tout ce qu'il faut savoir avant de participer au sommet.</p>
             </div>
-          </div>
 
-          <div>
-            <input type="checkbox" id="faq2">
-            <label for="faq2">
-                L'événement est-il gratuit ?
-            </label>
-            <div>
-                <p>
-                  Oui, l'accès aux conférences principales est gratuit. Certaines activités
-                  ou ateliers spécialisés peuvent toutefois nécessiter une inscription payante.
-                </p>
-            </div>
-          </div>
+            <div class="faq-list">
+                <!--FAQ 1-->
+                <div class="faq-item">
+                    <input type="checkbox" id="faq1" class="faq-toggle">
+                    <label for="faq1" class="faq-question">
+                        Comment puis-je m'inscrire à l'AfriConnect Summit 2026 ?
+                    </label>
+                    <div class="faq-answer">
+                        <p>
+                            Pour vous inscrire, cliquez sur le bouton « S'inscrire » présent sur la page d'accueil,
+                            remplissez le formulaire avec vos informations personnelles, puis validez votre inscription.
+                            Vous recevrez ensuite un e-mail de confirmation.
+                        </p>
+                    </div>
+                </div>
 
-          <div>
-            <input type="checkbox" id="faq3">
-            <label for="faq3">
-                Où se déroule l'événement ?
-            </label>
-            <div>
-                <p>
-                  L'africonnectsummit 2026 se déroule
-                  au centre universitaire Cheikh Anta
-                  Diop de Dakar, avec des espaces dédiés aux 
-                  conférences, aux expositions et aux rencontres
-                  professionnelles.
-                </p>
-            </div>
-          </div>
+                <!--FAQ 2-->
+                <div class="faq-item">
+                    <input type="checkbox" id="faq2" class="faq-toggle">
+                    <label for="faq2" class="faq-question">
+                        L'événement est-il gratuit ?
+                    </label>
+                    <div class="faq-answer">
+                        <p>
+                            Oui, l'accès aux conférences principales est gratuit. Certaines activités
+                            ou ateliers spécialisés peuvent toutefois nécessiter une inscription payante.
+                        </p>
+                    </div>
+                </div>
 
-          <div>
-            <input type="checkbox" id="faq4">
-            <label for="faq4">
-                Comment puis-je devenir intervenant ?
-            </label>
-            <div>
-                <p>
-                  Vous pouvez soumettre votre candidature en remplissant
-                   le formulaire dédié sur la page
-                  « Contact » ou en envoyant votre proposition
-                   de conférence à l'équipe organisatrice.
-                </p>
-            </div>
-          </div>
+                <!--FAQ 3-->
+                <div class="faq-item">
+                    <input type="checkbox" id="faq3" class="faq-toggle">
+                    <label for="faq3" class="faq-question">
+                        Où se déroule l'événement ?
+                    </label>
+                    <div class="faq-answer">
+                        <p>
+                            L'africonnectsummit 2026 se déroule
+                            au centre universitaire Cheikh Anta
+                            Diop de Dakar, avec des espaces dédiés aux
+                            conférences, aux expositions et aux rencontres
+                            professionnelles.
+                        </p>
+                    </div>
+                </div>
 
-          <div>
-            <input type="checkbox" id="faq5">
-            <label for="faq5">
-                Comment contacter les organisateurs ?
-            </label>
-            <div>
-                <p>
-                    Vous pouvez nous contacter via le formulaire
-                    de la page « Contact » ou en utilisant 
-                    l'adresse e-mail et le numéro de téléphone
-                    indiqués sur le site.
-                </p>
+                <!--FAQ 4-->
+                <div class="faq-item">
+                    <input type="checkbox" id="faq4" class="faq-toggle">
+                    <label for="faq4" class="faq-question">
+                        Comment puis-je devenir intervenant ?
+                    </label>
+                    <div class="faq-answer">
+                        <p>
+                            Vous pouvez soumettre votre candidature en remplissant
+                            le formulaire dédié sur la page
+                            « Contact » ou en envoyant votre proposition
+                            de conférence à l'équipe organisatrice.
+                        </p>
+                    </div>
+                </div>
+
+                <!--FAQ 5-->
+                <div class="faq-item">
+                    <input type="checkbox" id="faq5" class="faq-toggle">
+                    <label for="faq5" class="faq-question">
+                        Comment contacter les organisateurs ?
+                    </label>
+                    <div class="faq-answer">
+                        <p>
+                            Vous pouvez nous contacter via le formulaire
+                            de la page « Contact » ou en utilisant
+                            l'adresse e-mail et le numéro de téléphone
+                            indiqués sur le site.
+                        </p>
+                    </div>
+                </div>
             </div>
-          </div>
         </section>
 
-        <section>
-        <!-- Carte Google Maps -->
-         <h2>Nous trouver</h2>
-         <iframe src="https://maps.app.goo.gl/rwEPdDT48n6gL7SF6" width="600" height="450" allowfullscreen="" loading="lazy"></iframe>
+        <!--CARTE-->
+        <section class="map-section" id="map">
+            <!-- Carte Google Maps -->
+            <div class="section-header">
+                <h2 class="section-title">Nous trouver</h2>
+                <p>Le sommet se déroule au coeur de Dakar, à proximité des Almadies.</p>
+            </div>
+            <div class="map-card">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3859.451018429495!2d-17.466429863942473!3d14.687067975019886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec172891820e057%3A0x44c723c8e97e1dff!2sUniversit%C3%A9%20Cheikh%20Anta%20Diop%20de%20Dakar!5e0!3m2!1sfr!2ssn!4v1784639857128!5m2!1sfr!2ssn"
+                    class="map-iframe" width="100%" height="450"; allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
         </section>
     </main>
 
-    <footer>
-      <!-- Section footer -->
-        <div>
-        <div>
-            <a href="index.html">AfriConnect</a>
-            <p>
-                "Le sommet panafricain qui connecte
-                innovation, capitaux et talents du
-                continent."
-            </p>
-            <div>
-                <a href="">LinkedIn</a>
-                <a href="">Twitter</a>
-                <a href="">Instagram</a>
+    <!-- Section footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">AfriConnect</a>
+                <p class="footer-text">
+                    "Le sommet panafricain qui connecte
+                    innovation, capitaux et talents du
+                    continent."
+                </p>
+                <div class="socials-links">
+                     <a href="" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="intervenants.html">Intervenants</a></li>
+                    <li><a href="programme.html">Programme</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <ul class="footer-links">
+                    <li><a href="">Lieu</a></li>
+                    <li><a href="">Dates</a></li>
+                    <li><a href="">Billetterie</a></li>
+                    <li><a href="">Presse</a></li>
+                </ul>
             </div>
         </div>
 
-        <div>
-            <h4>Navigation</h4>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="intervenants.html">Intervenants</a></li>
-                <li><a href="programme.html">Programme</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+        <div class="footer-bottom">
+            <span>&copy; <span id="annee"></span> AfriConnect Summit.</span>
+            <span>Sénégal, Dakar</span>
         </div>
-
-        <div>
-            <h4>Informations</h4>
-            <ul>
-                <li><a href="">Lieu</a></li>
-                <li><a href="">Dates</a></li>
-                <li><a href="">Billetterie</a></li>
-                <li><a href="">Presse</a></li>
-            </ul>
-        </div>
-      </div>
-
-      <div>
-        <span>&copy; <span id="annee"></span> AfriConnect Summit.</span>
-        <span>Sénégal, Dakar</span>
-      </div>
     </footer>
+
+    <!-- Bootstrap 5 via CDN : script JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <!-- Bootstrap icons-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+    <!-- Votre script JavaScript -->
+    <script src="js/main.js"></script>
 </body>
+
 </html>

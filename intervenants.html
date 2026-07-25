@@ -1,153 +1,344 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Intervenants</title>
+   <!-- Votre feuille de style personnelle -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+          rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
+
 <body>
-    <nav>
-     <div>
-        <a href="index.html">AfriConnect Summit 2026</a>
-        <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="intervenants.html">Intervenants</a></li>
-            <li><a href="programme.html">Programme</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-            <button aria-label="Activer le mode sombre"></button>
-            <button aria-label="Ouvrir le menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-      </div>
+    <nav class="custom-navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">AfriConnect Summit 2026</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="programme.html">Programme</a></li>
+                <li><a href="intervenants.html" class="nav-active">Intervenants</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button aria-label="Activer le mode sombre" class="theme-toggle"><i class="bi bi-sun-fill"></i>
+                </button>
+                <button aria-label="Ouvrir le menu" class="menu-toggle">
+                     <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
     </nav>
 
-    <main>
-        <header>
-         <!-- Bannière + fil d'Ariane -->
-          <nav>
-             <a href="index.html">Accueil</a>
-            <span>Intervenants</span>
-          </nav>
-          <h1>Ceux qui font le sommet</h1>
-          <p>"Fondateurs, investisseurs et décideurs qui
-             viendront partager leur expérience à Dakar."
+    <main class="main-content">
+        <header class="page-hero" id="speakers-hero">
+            <!-- Bannière + fil d'Ariane -->
+            <nav class="breadcrumb" aria-label="Fil d'Ariane">
+                <a href="index.html">Accueil</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="breadcrumb-current">Intervenants</span>
+            </nav>
+            <h1 class="page-title">Ceux qui font le sommet</h1>
+            <p class="page-soustitle">"Fondateurs, investisseurs et décideurs qui
+                viendront partager leur expérience à Dakar."
             </p>
         </header>
 
-        <section>
-         <!-- Filtres + grilles des intervenants -->
-          <div>
-            <button data-filtre="tous">Tous</button>
-            <button data-filtre="ia-tech">IA & Tech</button>
-            <button data-filtre="business"> Business</button>
-            <button data-filtre="design">Design</button>
-            <button data-filtre="data">Data</button>
-          </div>
+        <!-- INTERVENANTS -->
+        <section class="speakers-section" id="speakers">
+            <!--FILTRES-->
+            <div class="filter-bar" id="filter-bar">
+                <button class="filter-btn active" id="filter-tous" data-filtre="all" type="button">Tous</button>
+                <button class="filter-btn" id="filter-tech" data-filtre="ia-tech" type="button">IA & Tech</button>
+                <button class="filter-btn" id="filter-business" data-filtre="business" type="button"> Business</button>
+                <button class="filter-btn" id="filter-design" data-filtre="design" type="button">Design</button>
+                <button class="filter-btn" id="filter-data" data-filtre="data" type="button">Data</button>
+            </div>
 
-          <div>
-            <article class="business">
-                 <img src="images/muslim.jpg" alt="Aminata Ka">
-                <h3>Aminata Ka</h3>
-                <p>Fondatrice, Paynova</p>
-                <span>Sénégal</span>
-            </article>
-             <article class="ia-tech">
-                <img src="https://images.unsplash.com/photo-1678282956162-f4d7e699f135?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Assane Traoré">
-                <h3>Assane Traoré</h3>
-                <p>DG, EcoGrid Africa</p>
-                <span>Ghana</span>
-             </article>
-            <article class="business">
-                <img src="https://images.unsplash.com/photo-1678282955795-200c1e18bc7d?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Youssou Koné">
-                <h3>Youssou Koné</h3>
-                <p>Partner, Sahel Ventures</p>
-                <span>Côte d'ivoire</span>
-            </article>
-            <article class="ia-tech">
-                 <img src="https://images.unsplash.com/photo-1678282955808-de92256dbd59?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="David Magasi">
-                <h3>David Magasi</h3>
-                <p>CEO, AgriChain Kenya</p>
-                <span>Kenya</span>
-            </article>
-            <article class="design">
-                <img src="https://images.unsplash.com/photo-1693074446664-bce48d76c912?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Nadia Ben Salah">
-                <h3>Nadia Ben Salah</h3>
-                <p>Directrice créatives, Littoral Sahel</p>
-                <span>Tunisie</span>
-            </article>
-             <article class="ia-tech">
-                <img src="https://images.unsplash.com/photo-1513152697235-fe74c283646a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDZ8fHxlbnwwfHx8fHw%3D" alt="Tunde Bakare">
-                <h3>Tunde Bakare</h3>
-                <p>CTO, Zenith Telecom</p>
-                <span>Nigéria</span>
-             </article>
-             <article class="data">
-                <img src="https://images.unsplash.com/photo-1639761189479-9b81abcc5d50?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDg2fHx8ZW58MHx8fHx8" alt="Grace Mutombo">
-                <h3>Grace Mutombo</h3>
-                <p>Head of Data, Umoja Logistics</p>
-                <span>RD Congo</span>
-             </article>
-            <article class="business">
-                <img src="https://images.unsplash.com/photo-1601576084861-5de423553c0f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDMxfHx8ZW58MHx8fHx8" alt="Samuel Osei">
-                <h3>Samuel Osei</h3>
-                <p>Managing Partner, Baobab Capital</p>
-                <span>Burkina Faso</span>
-            </article>
-             <article class="design">
-                <img src="https://images.unsplash.com/photo-1774773134122-1fc951fd68b2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDQxMXx8fGVufDB8fHx8fA%3D%3D" alt="Leila Nasser">
-                <h3>Leila Nasser</h3>
-                <p>Fondatrice Studio Harmattan</p>
-                <span>Maroc</span> 
-             </article>
-          </div>
+            <!--GRILLE-->
+            <div class="speakers-grid" id="speakers-grid">
+                <!--BUSINESS-->
+                <article class="speaker-card business" data-category="business" id="speaker-aminata">
+                    <div class="speaker-image-wrapper">
+                        <img src="images/muslim.jpg" alt="Aminata Ka" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-business">Business</span>
+                        <h3 class="speaker-name">Aminata Ka</h3>
+                        <p class="speaker-role">Fondatrice, Paynova</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">Sénégal</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+
+                <!--IA & TECH-->
+                <article class="speaker-card ia-tech" data-category="ia-tech" id="speaker-assane">
+                    <div class="speaker-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1678282956162-f4d7e699f135?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Assane Traoré" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-tech">IA & TECH</span>
+                        <h3 class="speaker-name">Assane Traoré</h3>
+                        <p class="speaker-role">DG, EcoGrid</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">Ghana</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+
+                <!--BUSINESS-->
+                <article class="speaker-card business" data-category="business" id="speaker-youssou">
+                    <div class="speaker-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1678282955795-200c1e18bc7d?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Youssou Koné" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-business">Investissement</span>
+                        <h3 class="speaker-name">Youssou Koné</h3>
+                        <p class="speaker-role">Partner, Sahel</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">Côte d'ivoire</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+
+                <!--IA & TECH-->
+                <article class="speaker-card ia-tech" data-category="ia-tech" id="speaker-david">
+                    <div class="speaker-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1678282955808-de92256dbd59?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="David Magasi" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-tech">AgriTech</span>
+                        <h3 class="speaker-name">David Magasi</h3>
+                        <p class="speaker-role">CEO, AgriChain</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">Kenya</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+
+                <!--DESIGN-->
+                <article class="speaker-card design"  data-category="design" id="speaker-nadia">
+                    <div class="speaker-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1693074446664-bce48d76c912?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Nadia Ben Salah" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-design">Design</span>
+                        <h3 class="speaker-name">Nadia Salah</h3>
+                        <p class="speaker-role">Directrice créatives</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">Tunisie</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+
+                <!--IA & TECH-->
+                <article class="speaker-card ia-tech" data-category="ia-tech" id="speaker-tunde">
+                    <div class="speaker-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513152697235-fe74c283646a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDZ8fHxlbnwwfHx8fHw%3D"
+                            alt="Tunde Bakare" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-tech">Telecom</span>
+                        <h3 class="speaker-name">Tunde Bakare</h3>
+                        <p class="speaker-role">CTO, Telecom</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">Nigéria</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+
+                <!--DATA-->
+                <article class="speaker-card data"  data-category="data" id="speaker-grace">
+                    <div class="speaker-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1639761189479-9b81abcc5d50?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDg2fHx8ZW58MHx8fHx8"
+                            alt="Grace Mutombo" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-data">Data</span>
+                        <h3 class="speaker-name">Grace Mumbo</h3>
+                        <p class="speaker-role">Head of Data</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">RD Congo</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+
+                <!--BUSINESS-->
+                <article class="speaker-card business"  data-category="business" id="speaker-samuel">
+                    <div class="speaker-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1601576084861-5de423553c0f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDMxfHx8ZW58MHx8fHx8"
+                            alt="Samuel Osei" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-business">VC</span>
+                        <h3 class="speaker-name">Samuel Osei</h3>
+                        <p class="speaker-role">Managing Partner</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">Burkina Faso</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+
+                <!--DESIGN-->
+                <article class="speaker-card design" data-category="design" id="speaker-leila">
+                    <div class="speaker-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1774773134122-1fc951fd68b2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDQxMXx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Leila Nasser" class="speaker-image">
+                    </div>
+                    <div class="speaker-content">
+                        <span class="speaker-badge badge-design">Design</span>
+                        <h3 class="speaker-name">Leila Nasser</h3>
+                        <p class="speaker-role">Fondatrice Harmattan</p>
+                        <div class="speaker-meta">
+                            <span class="speaker-country">Maroc</span>
+                        </div>
+                    </div>
+                        <div>
+                     <ul class="speaker-socials">
+                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                     </ul>
+                    </div>
+                    <button class="btn btn-primary">Voir profil</button>
+                </article>
+            </div>
         </section>
     </main>
 
-    <footer>
-     <!-- Section footer -->
-       <div>
-        <div>
-            <a href="index.html">AfriConnect</a>
-            <p>
-                "Le sommet panafricain qui connecte
-                innovation, capitaux et talents du
-                continent."
-            </p>
-            <div>
-                <a href="">LinkedIn</a>
-                <a href="">Twitter</a>
-                <a href="">Instagram</a>
+    <!-- Section footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">AfriConnect</a>
+                <p class="footer-text">
+                    "Le sommet panafricain qui connecte
+                    innovation, capitaux et talents du
+                    continent."
+                </p>
+                <div class="socials-links">
+                    <a href="" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="intervenants.html">Intervenants</a></li>
+                    <li><a href="programme.html">Programme</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <ul class="footer-links">
+                    <li><a href="">Lieu</a></li>
+                    <li><a href="">Dates</a></li>
+                    <li><a href="">Billetterie</a></li>
+                    <li><a href="">Presse</a></li>
+                </ul>
             </div>
         </div>
 
-        <div>
-            <h4>Navigation</h4>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="intervenants.html">Intervenants</a></li>
-                <li><a href="programme.html">Programme</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+        <div class="footer-bottom">
+            <span>&copy; <span id="annee"></span> AfriConnect Summit.</span>
+            <span>Sénégal, Dakar</span>
         </div>
-
-        <div>
-            <h4>Informations</h4>
-            <ul>
-                <li><a href="">Lieu</a></li>
-                <li><a href="">Dates</a></li>
-                <li><a href="">Billetterie</a></li>
-                <li><a href="">Presse</a></li>
-            </ul>
-        </div>
-      </div>
-
-      <div>
-        <span>&copy; <span id="annee"></span> AfriConnect Summit.</span>
-        <span>Sénégal, Dakar</span>
-      </div>
     </footer>
+
+
+    <!-- Bootstrap 5 via CDN : script JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <!-- Bootstrap icons-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+    <!-- Votre script JavaScript -->
+    <script src="js/main.js"></script>
 </body>
+
 </html>
