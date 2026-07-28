@@ -5,22 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Intervenants</title>
-   <!-- Votre feuille de style personnelle -->
+    <!-- FEUILLE DE STYLE CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <!-- GOOGLE FONTS IMPORTES -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-          rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- BOOTSTRAP-ICON -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 
 <body>
+    <!-- NAVBAR -->
     <nav class="custom-navbar">
         <div class="navbar-container">
+            <!-- LOGO -->
             <a href="index.html" class="logo">AfriConnect Summit 2026</a>
             <ul class="nav-links">
                 <li><a href="index.html">Accueil</a></li>
@@ -32,7 +38,7 @@
                 <button aria-label="Activer le mode sombre" class="theme-toggle"><i class="bi bi-sun-fill"></i>
                 </button>
                 <button aria-label="Ouvrir le menu" class="menu-toggle">
-                     <span></span>
+                    <span></span>
                     <span></span>
                     <span></span>
                 </button>
@@ -42,7 +48,7 @@
 
     <main class="main-content">
         <header class="page-hero" id="speakers-hero">
-            <!-- Bannière + fil d'Ariane -->
+            <!-- BANNIERE + FIL D'ARIANE -->
             <nav class="breadcrumb" aria-label="Fil d'Ariane">
                 <a href="index.html">Accueil</a>
                 <span class="breadcrumb-separator">/</span>
@@ -57,17 +63,18 @@
         <!-- INTERVENANTS -->
         <section class="speakers-section" id="speakers">
             <!--FILTRES-->
-            <div class="filter-bar" id="filter-bar">
-                <button class="filter-btn active" id="filter-tous" data-filtre="all" type="button">Tous</button>
-                <button class="filter-btn" id="filter-tech" data-filtre="ia-tech" type="button">IA & Tech</button>
-                <button class="filter-btn" id="filter-business" data-filtre="business" type="button"> Business</button>
-                <button class="filter-btn" id="filter-design" data-filtre="design" type="button">Design</button>
-                <button class="filter-btn" id="filter-data" data-filtre="data" type="button">Data</button>
+            <h2 class="section-title">Nos intervenants vedettes</h2>
+            <div class="filter-buttons" id="filter-buttons">
+                <button class="filter-btn active" id="filter-tous" data-filter="all" type="button">Tous</button>
+                <button class="filter-btn" id="filter-tech" data-filter="ia-tech" type="button">IA & Tech</button>
+                <button class="filter-btn" id="filter-business" data-filter="business" type="button"> Business</button>
+                <button class="filter-btn" id="filter-design" data-filter="design" type="button">Design</button>
+                <button class="filter-btn" id="filter-data" data-filter="data" type="button">Data</button>
             </div>
 
-            <!--GRILLE-->
+            <!-- GRILLE -->
             <div class="speakers-grid" id="speakers-grid">
-                <!--BUSINESS-->
+                <!-- BUSINESS -->
                 <article class="speaker-card business" data-category="business" id="speaker-aminata">
                     <div class="speaker-image-wrapper">
                         <img src="images/muslim.jpg" alt="Aminata Ka" class="speaker-image">
@@ -80,17 +87,17 @@
                             <span class="speaker-country">Sénégal</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
 
-                <!--IA & TECH-->
+                <!-- IA & TECH -->
                 <article class="speaker-card ia-tech" data-category="ia-tech" id="speaker-assane">
                     <div class="speaker-image-wrapper">
                         <img src="https://images.unsplash.com/photo-1678282956162-f4d7e699f135?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
@@ -104,17 +111,17 @@
                             <span class="speaker-country">Ghana</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
 
-                <!--BUSINESS-->
+                <!-- BUSINESS -->
                 <article class="speaker-card business" data-category="business" id="speaker-youssou">
                     <div class="speaker-image-wrapper">
                         <img src="https://images.unsplash.com/photo-1678282955795-200c1e18bc7d?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
@@ -128,17 +135,17 @@
                             <span class="speaker-country">Côte d'ivoire</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
 
-                <!--IA & TECH-->
+                <!-- IA & TECH -->
                 <article class="speaker-card ia-tech" data-category="ia-tech" id="speaker-david">
                     <div class="speaker-image-wrapper">
                         <img src="https://images.unsplash.com/photo-1678282955808-de92256dbd59?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
@@ -152,18 +159,18 @@
                             <span class="speaker-country">Kenya</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
 
-                <!--DESIGN-->
-                <article class="speaker-card design"  data-category="design" id="speaker-nadia">
+                <!-- DESIGN -->
+                <article class="speaker-card design" data-category="design" id="speaker-nadia">
                     <div class="speaker-image-wrapper">
                         <img src="https://images.unsplash.com/photo-1693074446664-bce48d76c912?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                             alt="Nadia Ben Salah" class="speaker-image">
@@ -176,17 +183,17 @@
                             <span class="speaker-country">Tunisie</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
 
-                <!--IA & TECH-->
+                <!-- IA & TECH -->
                 <article class="speaker-card ia-tech" data-category="ia-tech" id="speaker-tunde">
                     <div class="speaker-image-wrapper">
                         <img src="https://images.unsplash.com/photo-1513152697235-fe74c283646a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDZ8fHxlbnwwfHx8fHw%3D"
@@ -200,18 +207,18 @@
                             <span class="speaker-country">Nigéria</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
 
-                <!--DATA-->
-                <article class="speaker-card data"  data-category="data" id="speaker-grace">
+                <!-- DATA -->
+                <article class="speaker-card data" data-category="data" id="speaker-grace">
                     <div class="speaker-image-wrapper">
                         <img src="https://images.unsplash.com/photo-1639761189479-9b81abcc5d50?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDg2fHx8ZW58MHx8fHx8"
                             alt="Grace Mutombo" class="speaker-image">
@@ -224,18 +231,18 @@
                             <span class="speaker-country">RD Congo</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
 
-                <!--BUSINESS-->
-                <article class="speaker-card business"  data-category="business" id="speaker-samuel">
+                <!-- BUSINESS -->
+                <article class="speaker-card business" data-category="business" id="speaker-samuel">
                     <div class="speaker-image-wrapper">
                         <img src="https://images.unsplash.com/photo-1601576084861-5de423553c0f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDMxfHx8ZW58MHx8fHx8"
                             alt="Samuel Osei" class="speaker-image">
@@ -248,17 +255,17 @@
                             <span class="speaker-country">Burkina Faso</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
 
-                <!--DESIGN-->
+                <!-- DESIGN -->
                 <article class="speaker-card design" data-category="design" id="speaker-leila">
                     <div class="speaker-image-wrapper">
                         <img src="https://images.unsplash.com/photo-1774773134122-1fc951fd68b2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDQxMXx8fGVufDB8fHx8fA%3D%3D"
@@ -272,12 +279,12 @@
                             <span class="speaker-country">Maroc</span>
                         </div>
                     </div>
-                        <div>
-                     <ul class="speaker-socials">
-                        <li><a href=""> <i class="bi bi-twitter"></i></a></li>
-                        <li><a href=""> <i class="bi bi-instagram"></i></a></li>
-                        <li><a href=""> <i class="bi bi-facebook"></i></a></li>
-                     </ul>
+                    <div>
+                        <ul class="speaker-socials">
+                            <li><a href=""> <i class="bi bi-twitter"></i></a></li>
+                            <li><a href=""> <i class="bi bi-instagram"></i></a></li>
+                            <li><a href=""> <i class="bi bi-facebook"></i></a></li>
+                        </ul>
                     </div>
                     <button class="btn btn-primary">Voir profil</button>
                 </article>
@@ -285,7 +292,7 @@
         </section>
     </main>
 
-    <!-- Section footer -->
+    <!-- SECTION FOOTER -->
     <footer class="footer" id="footer">
         <div class="footer-grid">
             <div class="footer-brand">
@@ -303,7 +310,7 @@
             </div>
 
             <div class="footer-column">
-                <h4>Navigation</h4>
+                <h3>Navigation</h3>
                 <ul class="footer-links">
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="intervenants.html">Intervenants</a></li>
@@ -313,7 +320,7 @@
             </div>
 
             <div class="footer-column">
-                <h4>Informations</h4>
+                <h3>Informations</h3>
                 <ul class="footer-links">
                     <li><a href="">Lieu</a></li>
                     <li><a href="">Dates</a></li>
@@ -329,15 +336,15 @@
         </div>
     </footer>
 
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+        <i class="bi bi-arrow-up"></i>
+    </button>
 
-    <!-- Bootstrap 5 via CDN : script JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
-    </script>
-    <!-- Bootstrap icons-->
+    <!-- BOOTSTRAP ICON -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
         </script>
-    <!-- Votre script JavaScript -->
+    <!-- JAVA SCRIPT -->
     <script src="js/main.js"></script>
 </body>
 
