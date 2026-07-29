@@ -201,7 +201,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    /* FILTRES INTERVENANTS */
+    /* 6. FILTRES INTERVENANTS */
     const filterButtons =
         document.querySelectorAll(".filter-btn");
     const speakerCards =
@@ -238,7 +238,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    /* VALIDATION FORMULAIRE CONTACT */
+    /* 7. VALIDATION FORMULAIRE CONTACT */
     const form =
         document.querySelector(".contact-form");
 
@@ -372,7 +372,7 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
 
-    /* ANNEE DYNAMIQUE FOOTER */
+    /* 8. ANNEE DYNAMIQUE FOOTER */
     const annee =
         document.getElementById("annee");
 
@@ -383,7 +383,7 @@ document.addEventListener("DOMContentLoaded", () => {
         annee.textContent = date.getFullYear(); // 2026
     }
 
-    /* BOUTON RETOUR EN HAUT */
+    /* 9. BOUTON RETOUR EN HAUT */
     const backToTop =
         document.getElementById("backToTop");
 
@@ -409,7 +409,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    /* NAVBAR QUI CHANGE AU SCROLL */
+    /* 10. NAVBAR QUI CHANGE AU SCROLL */
     const navbar =
         document.querySelector(".custom-navbar");
 

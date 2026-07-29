@@ -95,6 +95,11 @@ body.dark-mode .badge-design {
     color: var(--secondary-color);
 }
 
+/* Bouton */
+body.dark-mode .btn-primary:hover,
+body.dark-mode .btn-secondary:hover{
+    background: rgb(58, 58, 57);
+}
 /* 3. ELEMENTS GLOBAUX REUTILISABLES */
 /* Bouton retour en haut */
 .back-to-top {
